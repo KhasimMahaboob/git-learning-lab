@@ -1,0 +1,2 @@
+This file demonstrates Git staging and commits.
+I am learning Git through hands-on practice.
