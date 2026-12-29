@@ -1,0 +1,134 @@
+[1mdiff --git a/01-git-fundamentals/README.md b/01-git-fundamentals/README.md[m
+[1mnew file mode 100644[m
+[1mindex 0000000..7063cce[m
+[1m--- /dev/null[m
+[1m+++ b/01-git-fundamentals/README.md[m
+[36m@@ -0,0 +1,68 @@[m
+[32m+[m[32m# Git Fundamentals[m
+[32m+[m
+[32m+[m[32m## Objective[m
+[32m+[m
+[32m+[m[32mUnderstand Git, version control, repositories, and the basic Git workflow.[m
+[32m+[m
+[32m+[m[32m## Learning Environment[m
+[32m+[m
+[32m+[m[32m- Ubuntu 24.04 on WSL 2[m
+[32m+[m[32m- Git[m
+[32m+[m[32m- GitHub[m
+[32m+[m[32m- Linux Terminal[m
+[32m+[m
+[32m+[m[32m## Concepts Covered[m
+[32m+[m
+[32m+[m[32m1. What is Version Control?[m
+[32m+[m[32m2. What is Git?[m
+[32m+[m[32m3. What is GitHub?[m
+[32m+[m[32m4. Difference between Git and GitHub.[m
+[32m+[m[32m5. What is a Git Repository?[m
+[32m+[m[32m6. What is the `.git` directory?[m
+[32m+[m[32m7. Working Directory.[m
+[32m+[m[32m8. Git Staging Area.[m
+[32m+[m[32m9. Git Commit.[m
+[32m+[m[32m10. Git Repository Initialization.[m
+[32m+[m
+[32m+[m[32m## Hands-on Exercises[m
+[32m+[m
+[32m+[m[32m1. Verified Git installation using `git --version`.[m
+[32m+[m[32m2. Created a project directory.[m
+[32m+[m[32m3. Initialized a Git repository using `git init`.[m
+[32m+[m[32m4. Inspected hidden files using `ls -la`.[m
+[32m+[m[32m5. Created an HTML file using Nano.[m
+[32m+[m[32m6. Checked repository status using `git status`.[m
+[32m+[m[32m7. Added a file to the staging area using `git add`.[m
+[32m+[m[32m8. Created the first commit using `git commit`.[m
+[32m+[m[32m9. Inspected commit history using `git log --oneline`.[m
+[32m+[m[32m10. Verified a clean working tree.[m
+[32m+[m
+[32m+[m[32m## Important Git Commands[m
+[32m+[m
+[32m+[m[32m| Command | Purpose |[m
+[32m+[m[32m|---|---|[m
+[32m+[m[32m| `git --version` | Check Git version |[m
+[32m+[m[32m| `git init` | Initialize a repository |[m
+[32m+[m[32m| `git status` | Check repository status |[m
+[32m+[m[32m| `git add` | Stage changes |[m
+[32m+[m[32m| `git commit` | Save a snapshot |[m
+[32m+[m[32m| `git log` | View commit history |[m
+[32m+[m[32m| `ls -la` | View hidden files |[m
+[32m+[m
+[32m+[m[32m## Key Learnings[m
+[32m+[m
+[32m+[m[32m- Version control tracks changes in files.[m
+[32m+[m[32m- Git is a distributed version control system.[m
+[32m+[m[32m- GitHub hosts Git repositories remotely.[m
+[32m+[m[32m- The `.git` directory stores repository metadata and history.[m
+[32m+[m[32m- The staging area prepares changes for committing.[m
+[32m+[m[32m- Commits preserve snapshots of project changes.[m
+[32m+[m[32m- Git helps track, compare, and restore project versions.[m
+[32m+[m
+[32m+[m[32m## Verification[m
+[32m+[m
+[32m+[m[32mSuccessfully initialized a Git repository, tracked an HTML file, created commits, and verified the repository history.[m
+[32m+[m
+[32m+[m[32m## Important Observation[m
+[32m+[m
+[32m+[m[32mGit does not automatically track every new file. Files must be added to the staging area before they become part of a commit.[m
+[1mdiff --git a/README.md b/README.md[m
+[1mnew file mode 100644[m
+[1mindex 0000000..8ca531f[m
+[1m--- /dev/null[m
+[1m+++ b/README.md[m
+[36m@@ -0,0 +1,50 @@[m
+[32m+[m[32m# Git and GitHub Hands-on Learning Lab[m
+[32m+[m
+[32m+[m[32mA structured, practical learning repository documenting my journey toward mastering Git, GitHub, version control and collaborative development.[m
+[32m+[m
+[32m+[m[32m## Objective[m
+[32m+[m
+[32m+[m[32mDevelop practical Git and GitHub skills through hands-on exercises, real-world scenarios, troubleshooting and documented projects.[m
+[32m+[m
+[32m+[m[32m## Learning Environment[m
+[32m+[m
+[32m+[m[32m- Ubuntu 24.04 on WSL 2[m
+[32m+[m[32m- Git[m
+[32m+[m[32m- GitHub[m
+[32m+[m[32m- Visual Studio Code[m
+[32m+[m[32m- Linux Terminal[m
+[32m+[m
+[32m+[m[32m## Learning Modules[m
+[32m+[m
+[32m+[m[32m| Module | Topics |[m
+[32m+[m[32m|---|---|[m
+[32m+[m[32m| 01 | Git Fundamentals |[m
+[32m+[m[32m| 02 | Git Staging and Commits |[m
+[32m+[m[32m| 03 | Git Branching and Merging |[m
+[32m+[m[32m| 04 | Git Remote and GitHub |[m
+[32m+[m[32m| 05 | Git Merge Conflicts |[m
+[32m+[m[32m| 06 | Git Collaboration |[m
+[32m+[m[32m| 07 | Advanced Git |[m
+[32m+[m
+[32m+[m[32m## Practical Projects[m
+[32m+[m
+[32m+[m[32m- Basic HTML project managed using Git.[m
+[32m+[m[32m- Feature branch development.[m
+[32m+[m[32m- Branch merging and conflict resolution.[m
+[32m+[m[32m- GitHub remote repository management.[m
+[32m+[m
+[32m+[m[32m## Learning Approach[m
+[32m+[m
+[32m+[m[32mEach module includes:[m
+[32m+[m
+[32m+[m[32m1. Concept explanations and definitions.[m
+[32m+[m[32m2. Commands and their purposes.[m
+[32m+[m[32m3. Hands-on implementation.[m
+[32m+[m[32m4. Verification and troubleshooting.[m
+[32m+[m[32m5. Key learnings and observations.[m
+[32m+[m
+[32m+[m[32m## Career Objective[m
+[32m+[m
+[32m+[m[32mBuilding practical foundations for Cloud Engineering, Cloud DevOps and Infrastructure Engineering.[m
+[32m+[m
+[32m+[m[32mLearning by doing. Practicing consistently. Documenting every step.[m
+[1mdiff --git a/index.html b/projects/basic-html-project/index.html[m
+[1msimilarity index 100%[m
+[1mrename from index.html[m
+[1mrename to projects/basic-html-project/index.html[m
