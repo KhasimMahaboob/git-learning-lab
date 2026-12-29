@@ -1,0 +1,6 @@
+Git Staging and Commit Management
+
+Git tracks changes in files.
+The staging area prepares changes for commits.
+A commit saves a snapshot of staged changes.
+Git helps developers maintain project history and collaborate.
